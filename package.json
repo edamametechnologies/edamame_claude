@@ -1,0 +1,28 @@
+{
+  "name": "@edamame/claude-shared",
+  "version": "1.0.0",
+  "description": "Shared EDAMAME Security components for Claude agent plugins",
+  "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "exports": {
+    "./bridge/edamame_client.mjs": "./bridge/edamame_client.mjs",
+    "./bridge/control_center_app.html": "./bridge/control_center_app.html",
+    "./service/posture_facade.mjs": "./service/posture_facade.mjs",
+    "./skills/*": "./skills/*"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/edamametechnologies/edamame_claude.git"
+  },
+  "author": "EDAMAME Technologies <info@edamame.tech>",
+  "license": "Apache-2.0",
+  "keywords": [
+    "edamame",
+    "security",
+    "claude",
+    "mcp",
+    "shared"
+  ]
+}
